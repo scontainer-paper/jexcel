@@ -1,0 +1,1 @@
+"""Local JExcel web application."""

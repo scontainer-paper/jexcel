@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "file": "ngff-schema-image.json",
+      "url": "https://raw.githubusercontent.com/ome/ngff-spec/a4c68004fdb8a8d822367205dc12f9574a32ddf8/schemas/image.schema",
+      "sha256": "89fe8ef5fe1537e142a8034473597e2b7d372e2f6954677bf49b7197e87adb9e"
+    },
+    {
+      "file": "ngff-idr-livingobjects.json",
+      "url": "https://livingobjects.ebi.ac.uk/idr/zarr/v0.4/idr0062A/6001240.zarr/.zattrs",
+      "sha256": "1e2053235c14e8a5b3e7f5c5b40eb0cae75e9264e39af2b08258c3adbc2fd7f1"
+    }
+  ],
+  "selection": {
+    "fields": [
+      "multiscales[].name",
+      "multiscales[].version",
+      "multiscales[].axes",
+      "multiscales[].datasets",
+      "omero.channels"
+    ],
+    "schema": "Expand local definitions; select standard channel/time/space axis types; expose unit declared by contains; omit optional multiscale-level transformations; close named object fields.",
+    "data": "Field projection; retained values and arrays unchanged. Source axes are channel and space objects; observed transformations are scale."
+  },
+  "records": 1,
+  "rows": {
+    "record": 1,
+    "multiscale": 1,
+    "dataset": 3,
+    "transform": 3,
+    "scale": 12,
+    "translation": 0,
+    "axis": 4,
+    "channel": 2
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "Record": [
+    {
+      "id": "6001240"
+    }
+  ],
+  "Multiscale": [
+    {
+      "id": "M1",
+      "parent": "6001240",
+      "version": "0.4"
+    }
+  ],
+  "Dataset": [
+    {
+      "id": "D1-1",
+      "parent": "M1",
+      "path": "0"
+    },
+    {
+      "id": "D1-2",
+      "parent": "M1",
+      "path": "1"
+    },
+    {
+      "id": "D1-3",
+      "parent": "M1",
+      "path": "2"
+    }
+  ],
+  "Transform": [
+    {
+      "id": "scale:T1-1-1",
+      "parent": "D1-1",
+      "type": "scale"
+    },
+    {
+      "id": "scale:T1-2-1",
+      "parent": "D1-2",
+      "type": "scale"
+    },
+    {
+      "id": "scale:T1-3-1",
+      "parent": "D1-3",
+      "type": "scale"
+    }
+  ],
+  "Translation": []
+}

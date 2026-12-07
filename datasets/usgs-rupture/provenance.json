@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "file": "geojson-featurecollection.schema.json",
+      "url": "https://geojson.org/schema/FeatureCollection.json",
+      "sha256": "83e781f1513e447be9287b2180c300621f8b4c65245d7822a22fcf39431e0471"
+    },
+    {
+      "file": "usgs-ridgecrest-rupture.json",
+      "url": "https://earthquake.usgs.gov/product/shakemap/ci38457511/atlas/1594160054783/download/rupture.json",
+      "sha256": "19d6e93ff3cf2f848dfa314398341fa92e876564098894f2551656fb7ee2675a"
+    }
+  ],
+  "selection": {
+    "fields": [
+      "type",
+      "features[].type",
+      "features[].geometry.type",
+      "features[].geometry.coordinates"
+    ],
+    "geometry": "Published MultiPolygon branch; optional bbox excluded.",
+    "data": "Field projection; all retained source values and array entries unchanged."
+  },
+  "records": 1,
+  "rows": {
+    "record": 1,
+    "feature": 1,
+    "polygon": 1,
+    "ring": 11,
+    "point": 101,
+    "coordinate": 303
+  }
+}

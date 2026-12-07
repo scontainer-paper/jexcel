@@ -1,0 +1,16 @@
+!!ObjTables type='Schema' tableFormat='row'
+!Name	!Type	!Parent	!Format	!Verbose name	!Verbose name plural
+Record	Class		row	record	record
+id	Attribute	Record	String(primary=True, unique=True, min_length=1)	id	
+filename	Attribute	Record	String(min_length=0)	filename	
+technologyPlatform	Attribute	Record	String(min_length=0)	technologyPlatform	
+File	Class		row	file	file
+id	Attribute	File	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	File	ManyToOne('Record', related_name='file_children', min_related=1)	parent	
+name	Attribute	File	String(min_length=0)	name	
+type	Attribute	File	Enum(['Raw Data File', 'Derived Data File', 'Image File', 'Acquisition Parameter Data File', 'Derived Spectral Data File', 'Protein Assignment File', 'Raw Spectral Data File', 'Peptide Assignment File', 'Array Data File', 'Derived Array Data File', 'Post Translational Modification Assignment File', 'Derived Array Data Matrix File', 'Free Induction Decay Data File', 'Metabolite Assignment File', 'Array Data Matrix File'])	type	
+Comment	Class		row	comment	comment
+id	Attribute	Comment	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Comment	ManyToOne('File', related_name='comment_children', min_related=1)	parent	
+name	Attribute	Comment	String(min_length=0)	name	
+value	Attribute	Comment	String(min_length=0)	value	

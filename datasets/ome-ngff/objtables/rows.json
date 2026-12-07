@@ -1,0 +1,169 @@
+{
+  "record": [
+    {
+      "id": "6001240"
+    }
+  ],
+  "multiscale": [
+    {
+      "id": "M1",
+      "parent": "6001240",
+      "version": "0.4"
+    }
+  ],
+  "dataset": [
+    {
+      "id": "D1-1",
+      "parent": "M1",
+      "path": "0"
+    },
+    {
+      "id": "D1-2",
+      "parent": "M1",
+      "path": "1"
+    },
+    {
+      "id": "D1-3",
+      "parent": "M1",
+      "path": "2"
+    }
+  ],
+  "scale": [
+    {
+      "id": "S1-1-1-1",
+      "parent": "T1-1-1",
+      "value": 1.0
+    },
+    {
+      "id": "S1-1-1-2",
+      "parent": "T1-1-1",
+      "value": 0.5002025531914894
+    },
+    {
+      "id": "S1-1-1-3",
+      "parent": "T1-1-1",
+      "value": 0.3603981534640209
+    },
+    {
+      "id": "S1-1-1-4",
+      "parent": "T1-1-1",
+      "value": 0.3603981534640209
+    },
+    {
+      "id": "S1-2-1-1",
+      "parent": "T1-2-1",
+      "value": 1.0
+    },
+    {
+      "id": "S1-2-1-2",
+      "parent": "T1-2-1",
+      "value": 0.5002025531914894
+    },
+    {
+      "id": "S1-2-1-3",
+      "parent": "T1-2-1",
+      "value": 0.7207963069280418
+    },
+    {
+      "id": "S1-2-1-4",
+      "parent": "T1-2-1",
+      "value": 0.7207963069280418
+    },
+    {
+      "id": "S1-3-1-1",
+      "parent": "T1-3-1",
+      "value": 1.0
+    },
+    {
+      "id": "S1-3-1-2",
+      "parent": "T1-3-1",
+      "value": 0.5002025531914894
+    },
+    {
+      "id": "S1-3-1-3",
+      "parent": "T1-3-1",
+      "value": 1.4415926138560835
+    },
+    {
+      "id": "S1-3-1-4",
+      "parent": "T1-3-1",
+      "value": 1.4415926138560835
+    }
+  ],
+  "translation": [],
+  "axis": [
+    {
+      "id": "A1-1",
+      "parent": "M1",
+      "name": "c",
+      "type": "channel"
+    },
+    {
+      "id": "A1-2",
+      "parent": "M1",
+      "name": "z",
+      "type": "space",
+      "unit": "micrometer"
+    },
+    {
+      "id": "A1-3",
+      "parent": "M1",
+      "name": "y",
+      "type": "space",
+      "unit": "micrometer"
+    },
+    {
+      "id": "A1-4",
+      "parent": "M1",
+      "name": "x",
+      "type": "space",
+      "unit": "micrometer"
+    }
+  ],
+  "channel": [
+    {
+      "id": "H1",
+      "parent": "6001240",
+      "active": true,
+      "color": "0000FF",
+      "family": "linear",
+      "label": "LaminB1",
+      "window.end": 1500.0,
+      "window.max": 65535.0,
+      "window.min": 0.0,
+      "window.start": 0.0,
+      "window.id": "window-H1"
+    },
+    {
+      "id": "H2",
+      "parent": "6001240",
+      "active": true,
+      "color": "FFFF00",
+      "family": "linear",
+      "label": "Dapi",
+      "window.end": 1500.0,
+      "window.max": 65535.0,
+      "window.min": 0.0,
+      "window.start": 0.0,
+      "window.id": "window-H2"
+    }
+  ],
+  "scale_transform": [
+    {
+      "id": "T1-1-1",
+      "parent": "D1-1",
+      "type": "scale"
+    },
+    {
+      "id": "T1-2-1",
+      "parent": "D1-2",
+      "type": "scale"
+    },
+    {
+      "id": "T1-3-1",
+      "parent": "D1-3",
+      "type": "scale"
+    }
+  ],
+  "translation_transform": []
+}

@@ -1,0 +1,43 @@
+{
+  "Record": [
+    {
+      "id": "6001240"
+    }
+  ],
+  "Multiscale": [
+    {
+      "id": "M1",
+      "parent": "6001240",
+      "version": "0.4"
+    }
+  ],
+  "Axis": [
+    {
+      "id": "A1-1",
+      "parent": "M1",
+      "name": "c",
+      "type": "channel"
+    },
+    {
+      "id": "A1-2",
+      "parent": "M1",
+      "name": "z",
+      "type": "space",
+      "unit": "micrometer"
+    },
+    {
+      "id": "A1-3",
+      "parent": "M1",
+      "name": "y",
+      "type": "space",
+      "unit": "micrometer"
+    },
+    {
+      "id": "A1-4",
+      "parent": "M1",
+      "name": "x",
+      "type": "space",
+      "unit": "micrometer"
+    }
+  ]
+}

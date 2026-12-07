@@ -1,0 +1,59 @@
+{
+  "type": "object",
+  "properties": {
+    "filename": {
+      "type": "string"
+    },
+    "technologyPlatform": {
+      "type": "string"
+    },
+    "dataFiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "Raw Data File",
+              "Derived Data File",
+              "Image File",
+              "Acquisition Parameter Data File",
+              "Derived Spectral Data File",
+              "Protein Assignment File",
+              "Raw Spectral Data File",
+              "Peptide Assignment File",
+              "Array Data File",
+              "Derived Array Data File",
+              "Post Translational Modification Assignment File",
+              "Derived Array Data Matrix File",
+              "Free Induction Decay Data File",
+              "Metabolite Assignment File",
+              "Array Data Matrix File"
+            ]
+          },
+          "comments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

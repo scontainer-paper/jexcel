@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jexcel"
+version = "0.1.0"
+description = "Schema-derived Excel forms with nested headers and reversible JSON import/export"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "xlsxwriter>=3.2,<4",
+    "openpyxl>=3.1,<4",
+    "jsonschema[format]>=4.23,<5",
+    "fastapi>=0.115,<1",
+    "uvicorn[standard]>=0.34,<1",
+    "hypothesis-jsonschema>=0.23,<0.24",
+]
+
+[project.scripts]
+jexcel = "jexcel.cli:main"
+jexcel-web = "jexcel.web.app:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/jexcel"]

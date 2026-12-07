@@ -1,0 +1,234 @@
+{
+  "record": [
+    {
+      "id": "R1",
+      "filename": "a_gilbert-assay-Gx.txt",
+      "technologyPlatform": "454 GS FLX"
+    },
+    {
+      "id": "R2",
+      "filename": "a_gilbert-assay-Tx.txt",
+      "technologyPlatform": "454 GS FLX"
+    }
+  ],
+  "file": [
+    {
+      "id": "F1-1",
+      "parent": "R1",
+      "name": "EWOEPZA02.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F1-2",
+      "parent": "R1",
+      "name": "EX398L101.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F1-3",
+      "parent": "R1",
+      "name": "EX398L102.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F1-4",
+      "parent": "R1",
+      "name": "EXHS9OF02.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F1-5",
+      "parent": "R1",
+      "name": "EXHS9OF01.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F1-6",
+      "parent": "R1",
+      "name": "EWOEPZA01.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-1",
+      "parent": "R2",
+      "name": "EVHINN101.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-2",
+      "parent": "R2",
+      "name": "EVNG8PH02.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-3",
+      "parent": "R2",
+      "name": "EVHINN103.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-4",
+      "parent": "R2",
+      "name": "EVHINN116.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-5",
+      "parent": "R2",
+      "name": "EVUSNDQ03.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-6",
+      "parent": "R2",
+      "name": "EVNG8PH01.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-7",
+      "parent": "R2",
+      "name": "EVHINN109.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-8",
+      "parent": "R2",
+      "name": "EVHINN102.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-9",
+      "parent": "R2",
+      "name": "EVHINN111.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-10",
+      "parent": "R2",
+      "name": "EVHINN104.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-11",
+      "parent": "R2",
+      "name": "EVHINN113.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-12",
+      "parent": "R2",
+      "name": "EVHINN106.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-13",
+      "parent": "R2",
+      "name": "EVNG8PH03.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-14",
+      "parent": "R2",
+      "name": "EVHINN114.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-15",
+      "parent": "R2",
+      "name": "EVHINN112.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-16",
+      "parent": "R2",
+      "name": "EVHINN115.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-17",
+      "parent": "R2",
+      "name": "EVHINN107.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-18",
+      "parent": "R2",
+      "name": "EVNG8PH04.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-19",
+      "parent": "R2",
+      "name": "EVHINN110.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-20",
+      "parent": "R2",
+      "name": "EVUSNDQ04.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-21",
+      "parent": "R2",
+      "name": "EVHINN108.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-22",
+      "parent": "R2",
+      "name": "EVUSNDQ02.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-23",
+      "parent": "R2",
+      "name": "EVHINN105.sff",
+      "type": "Raw Data File"
+    },
+    {
+      "id": "F2-24",
+      "parent": "R2",
+      "name": "EVUSNDQ01.sff",
+      "type": "Raw Data File"
+    }
+  ],
+  "comment": [
+    {
+      "id": "C1-1-1",
+      "parent": "F1-1",
+      "name": "TraceDB",
+      "value": "ftp://ftp.ncbi.nih.gov/pub/TraceDB/ShortRead/SRA000266/EWOEPZA02.sff"
+    },
+    {
+      "id": "C1-2-1",
+      "parent": "F1-2",
+      "name": "TraceDB",
+      "value": "ftp://ftp.ncbi.nih.gov/pub/TraceDB/ShortRead/SRA000266/EX398L101.sff"
+    },
+    {
+      "id": "C1-3-1",
+      "parent": "F1-3",
+      "name": "TraceDB",
+      "value": "ftp://ftp.ncbi.nih.gov/pub/TraceDB/ShortRead/SRA000266/EX398L102.sff"
+    },
+    {
+      "id": "C1-4-1",
+      "parent": "F1-4",
+      "name": "TraceDB",
+      "value": "ftp://ftp.ncbi.nih.gov/pub/TraceDB/ShortRead/SRA000266/EXHS9OF02.sff"
+    },
+    {
+      "id": "C1-5-1",
+      "parent": "F1-5",
+      "name": "TraceDB",
+      "value": "ftp://ftp.ncbi.nih.gov/pub/TraceDB/ShortRead/SRA000266/EXHS9OF01.sff"
+    },
+    {
+      "id": "C1-6-1",
+      "parent": "F1-6",
+      "name": "TraceDB",
+      "value": "ftp://ftp.ncbi.nih.gov/pub/TraceDB/ShortRead/SRA000266/EWOEPZA01.sff"
+    }
+  ]
+}

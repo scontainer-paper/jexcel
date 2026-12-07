@@ -1,0 +1,37 @@
+{
+  "repository": "https://github.com/ISA-tools/isa-api",
+  "commit": "a0a709a3f5e42aaa134871cf147f72b61504fb35",
+  "data_path": "isa-cookbook/content/notebooks/json/BII-S-3/BII-S-3.json",
+  "data_sha256": "e83468654fb0cc2372fa6a1817442ab158b3b884053c215356668663aca9ef3b",
+  "study_title": "Metagenomes and Metatranscriptomes of phytoplankton blooms from an ocean acidification mesocosm experiment",
+  "projection": {
+    "assay": [
+      "filename",
+      "technologyPlatform",
+      "dataFiles"
+    ],
+    "dataFile": [
+      "name",
+      "type",
+      "comments"
+    ],
+    "comment": [
+      "name",
+      "value"
+    ]
+  },
+  "schema_paths": [
+    "isatools/resources/schemas/v1.0.0/assay_schema.json",
+    "isatools/resources/schemas/v1.0.0/data_schema.json",
+    "isatools/resources/schemas/v1.0.0/comment_schema.json"
+  ],
+  "records": 2,
+  "file_rows": 30,
+  "comment_rows": 6,
+  "archived_source_files": [
+    "source/assay_schema.json",
+    "source/data_schema.json",
+    "source/comment_schema.json",
+    "source/BII-S-3.json"
+  ]
+}

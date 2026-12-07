@@ -1,0 +1,50 @@
+!!ObjTables type='Schema' tableFormat='row'
+!Name	!Type	!Parent	!Format	!Verbose name	!Verbose name plural
+Transform	Class		multiple_cells	transform	transform
+id	Attribute	Transform	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Transform	ManyToOne('Dataset', related_name='transform_children', min_related=1)	parent	
+ScaleTransform	Class	Transform	row	scale_transform	scale_transform
+id	Attribute	ScaleTransform	String(primary=True, unique=True, min_length=1)	id	
+type	Attribute	ScaleTransform	Enum(['scale'])	type	
+TranslationTransform	Class	Transform	row	translation_transform	translation_transform
+id	Attribute	TranslationTransform	String(primary=True, unique=True, min_length=1)	id	
+type	Attribute	TranslationTransform	Enum(['translation'])	type	
+Scale	Class		row	scale	scale
+id	Attribute	Scale	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Scale	ManyToOne('ScaleTransform', related_name='scale_children', min_related=1, min_related_rev=2)	parent	
+value	Attribute	Scale	Float(nan=False)	value	
+Translation	Class		row	translation	translation
+id	Attribute	Translation	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Translation	ManyToOne('TranslationTransform', related_name='translation_children', min_related=1, min_related_rev=2)	parent	
+value	Attribute	Translation	Float(nan=False)	value	
+Record	Class		row	record	record
+id	Attribute	Record	String(primary=True, unique=True, min_length=1)	id	
+Multiscale	Class		row	multiscale	multiscale
+id	Attribute	Multiscale	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Multiscale	ManyToOne('Record', related_name='multiscale_children', min_related=1)	parent	
+name	Attribute	Multiscale	String(min_length=0)	name	
+version	Attribute	Multiscale	Enum(['0.4'])	version	
+Dataset	Class		row	dataset	dataset
+id	Attribute	Dataset	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Dataset	ManyToOne('Multiscale', related_name='dataset_children', min_related=1)	parent	
+path	Attribute	Dataset	String(min_length=1)	path	
+Axis	Class		row	axis	axis
+id	Attribute	Axis	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Axis	ManyToOne('Multiscale', related_name='axis_children', min_related=1)	parent	
+name	Attribute	Axis	String(min_length=1)	name	
+type	Attribute	Axis	Enum(['channel', 'time', 'space'])	type	
+unit	Attribute	Axis	String(min_length=0)	unit	
+Channel	Class		row	channel	channel
+id	Attribute	Channel	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Channel	ManyToOne('Record', related_name='channel_children', min_related=1)	parent	
+label	Attribute	Channel	String(min_length=0)	label	
+family	Attribute	Channel	String(min_length=0)	family	
+color	Attribute	Channel	String(min_length=1)	color	
+active	Attribute	Channel	Boolean	active	
+window	Attribute	Channel	OneToOne('ChannelWindow', related_name='owner')	window	
+ChannelWindow	Class		multiple_cells	ChannelWindow	ChannelWindow
+id	Attribute	ChannelWindow	String(primary=True, unique=True, min_length=1)	id	
+end	Attribute	ChannelWindow	Float(nan=False)	end	
+max	Attribute	ChannelWindow	Float(nan=False)	max	
+min	Attribute	ChannelWindow	Float(nan=False)	min	
+start	Attribute	ChannelWindow	Float(nan=False)	start	

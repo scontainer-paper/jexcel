@@ -1,0 +1,33 @@
+{
+  "Record": [
+    {
+      "id": "6001240"
+    }
+  ],
+  "Channel": [
+    {
+      "id": "H1",
+      "parent": "6001240",
+      "active": true,
+      "color": "0000FF",
+      "family": "linear",
+      "label": "LaminB1",
+      "window_end": 1500.0,
+      "window_max": 65535.0,
+      "window_min": 0.0,
+      "window_start": 0.0
+    },
+    {
+      "id": "H2",
+      "parent": "6001240",
+      "active": true,
+      "color": "FFFF00",
+      "family": "linear",
+      "label": "Dapi",
+      "window_end": 1500.0,
+      "window_max": 65535.0,
+      "window_min": 0.0,
+      "window_start": 0.0
+    }
+  ]
+}

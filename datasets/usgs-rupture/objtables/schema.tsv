@@ -1,0 +1,23 @@
+!!ObjTables type='Schema' tableFormat='row'
+!Name	!Type	!Parent	!Format	!Verbose name	!Verbose name plural
+Record	Class		row	record	record
+id	Attribute	Record	String(primary=True, unique=True, min_length=1)	id	
+type	Attribute	Record	Enum(['FeatureCollection'])	type	
+Feature	Class		row	feature	feature
+id	Attribute	Feature	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Feature	ManyToOne('Record', related_name='feature_children', min_related=1)	parent	
+type	Attribute	Feature	Enum(['Feature'])	type	
+geometry_type	Attribute	Feature	String(min_length=1)	geometry_type	
+Polygon	Class		row	polygon	polygon
+id	Attribute	Polygon	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Polygon	ManyToOne('Feature', related_name='polygon_children', min_related=1)	parent	
+Ring	Class		row	ring	ring
+id	Attribute	Ring	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Ring	ManyToOne('Polygon', related_name='ring_children', min_related=1)	parent	
+Point	Class		row	point	point
+id	Attribute	Point	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Point	ManyToOne('Ring', related_name='point_children', min_related=1)	parent	
+Coordinate	Class		row	coordinate	coordinate
+id	Attribute	Coordinate	String(primary=True, unique=True, min_length=1)	id	
+parent	Attribute	Coordinate	ManyToOne('Point', related_name='coordinate_children', min_related=1)	parent	
+value	Attribute	Coordinate	Float(nan=False)	value	

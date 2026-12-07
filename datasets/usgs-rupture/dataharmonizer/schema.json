@@ -1,0 +1,708 @@
+{
+  "name": "usgs_rupture",
+  "id": "https://example.org/dcexcel-evaluation/usgs-rupture",
+  "version": "1.0",
+  "prefixes": {
+    "linkml": {
+      "prefix_prefix": "linkml",
+      "prefix_reference": "https://w3id.org/linkml/"
+    },
+    "xsd": {
+      "prefix_prefix": "xsd",
+      "prefix_reference": "http://www.w3.org/2001/XMLSchema#"
+    },
+    "shex": {
+      "prefix_prefix": "shex",
+      "prefix_reference": "http://www.w3.org/ns/shex#"
+    },
+    "schema": {
+      "prefix_prefix": "schema",
+      "prefix_reference": "http://schema.org/"
+    }
+  },
+  "default_prefix": "https://example.org/dcexcel-evaluation/usgs-rupture/",
+  "default_range": "string",
+  "types": {
+    "string": {
+      "name": "string",
+      "description": "A character string",
+      "notes": [
+        "In RDF serializations, a slot with range of string is treated as a literal or type xsd:string. If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"string\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "exact_mappings": [
+        "schema:Text"
+      ],
+      "base": "str",
+      "uri": "xsd:string"
+    },
+    "integer": {
+      "name": "integer",
+      "description": "An integer",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"integer\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "exact_mappings": [
+        "schema:Integer"
+      ],
+      "base": "int",
+      "uri": "xsd:integer"
+    },
+    "boolean": {
+      "name": "boolean",
+      "description": "A binary (true or false) value",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"boolean\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "exact_mappings": [
+        "schema:Boolean"
+      ],
+      "base": "Bool",
+      "uri": "xsd:boolean",
+      "repr": "bool"
+    },
+    "float": {
+      "name": "float",
+      "description": "A real number that conforms to the xsd:float specification",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"float\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "exact_mappings": [
+        "schema:Float"
+      ],
+      "base": "float",
+      "uri": "xsd:float"
+    },
+    "double": {
+      "name": "double",
+      "description": "A real number that conforms to the xsd:double specification",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"double\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "close_mappings": [
+        "schema:Float"
+      ],
+      "base": "float",
+      "uri": "xsd:double"
+    },
+    "decimal": {
+      "name": "decimal",
+      "description": "A real number with arbitrary precision that conforms to the xsd:decimal specification",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"decimal\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "broad_mappings": [
+        "schema:Number"
+      ],
+      "base": "Decimal",
+      "uri": "xsd:decimal"
+    },
+    "time": {
+      "name": "time",
+      "description": "A time object represents a (local) time of day, independent of any particular day",
+      "notes": [
+        "URI is dateTime because OWL reasoners do not work with straight date or time",
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"time\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "exact_mappings": [
+        "schema:Time"
+      ],
+      "base": "XSDTime",
+      "uri": "xsd:time",
+      "repr": "str"
+    },
+    "date": {
+      "name": "date",
+      "description": "a date (year, month and day) in an idealized calendar",
+      "notes": [
+        "URI is dateTime because OWL reasoners don't work with straight date or time",
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"date\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "exact_mappings": [
+        "schema:Date"
+      ],
+      "base": "XSDDate",
+      "uri": "xsd:date",
+      "repr": "str"
+    },
+    "datetime": {
+      "name": "datetime",
+      "description": "The combination of a date and time",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"datetime\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "exact_mappings": [
+        "schema:DateTime"
+      ],
+      "base": "XSDDateTime",
+      "uri": "xsd:dateTime",
+      "repr": "str"
+    },
+    "date_or_datetime": {
+      "name": "date_or_datetime",
+      "description": "Either a date or a datetime",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"date_or_datetime\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "base": "str",
+      "uri": "linkml:DateOrDatetime",
+      "repr": "str"
+    },
+    "uriorcurie": {
+      "name": "uriorcurie",
+      "description": "a URI or a CURIE",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"uriorcurie\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "base": "URIorCURIE",
+      "uri": "xsd:anyURI",
+      "repr": "str"
+    },
+    "curie": {
+      "name": "curie",
+      "conforms_to": "https://www.w3.org/TR/curie/",
+      "description": "a compact URI",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"curie\"."
+      ],
+      "comments": [
+        "in RDF serializations this MUST be expanded to a URI",
+        "in non-RDF serializations MAY be serialized as the compact representation"
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "base": "Curie",
+      "uri": "xsd:string",
+      "repr": "str"
+    },
+    "uri": {
+      "name": "uri",
+      "conforms_to": "https://www.ietf.org/rfc/rfc3987.txt",
+      "description": "a complete URI",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"uri\"."
+      ],
+      "comments": [
+        "in RDF serializations a slot with range of uri is treated as a literal or type xsd:anyURI unless it is an identifier or a reference to an identifier, in which case it is translated directly to a node"
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "close_mappings": [
+        "schema:URL"
+      ],
+      "base": "URI",
+      "uri": "xsd:anyURI",
+      "repr": "str"
+    },
+    "ncname": {
+      "name": "ncname",
+      "description": "Prefix part of CURIE",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"ncname\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "base": "NCName",
+      "uri": "xsd:string",
+      "repr": "str"
+    },
+    "objectidentifier": {
+      "name": "objectidentifier",
+      "description": "A URI or CURIE that represents an object in the model.",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"objectidentifier\"."
+      ],
+      "comments": [
+        "Used for inheritance and type checking"
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "base": "ElementIdentifier",
+      "uri": "shex:iri",
+      "repr": "str"
+    },
+    "nodeidentifier": {
+      "name": "nodeidentifier",
+      "description": "A URI, CURIE or BNODE that represents a node in a model.",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"nodeidentifier\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "base": "NodeIdentifier",
+      "uri": "shex:nonLiteral",
+      "repr": "str"
+    },
+    "jsonpointer": {
+      "name": "jsonpointer",
+      "conforms_to": "https://datatracker.ietf.org/doc/html/rfc6901",
+      "description": "A string encoding a JSON Pointer. The value of the string MUST conform to JSON Point syntax and SHOULD dereference to a valid object within the current instance document when encoded in tree form.",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"jsonpointer\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "base": "str",
+      "uri": "xsd:string",
+      "repr": "str"
+    },
+    "jsonpath": {
+      "name": "jsonpath",
+      "conforms_to": "https://www.ietf.org/archive/id/draft-goessner-dispatch-jsonpath-00.html",
+      "description": "A string encoding a JSON Path. The value of the string MUST conform to JSON Point syntax and SHOULD dereference to zero or more valid objects within the current instance document when encoded in tree form.",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"jsonpath\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "base": "str",
+      "uri": "xsd:string",
+      "repr": "str"
+    },
+    "sparqlpath": {
+      "name": "sparqlpath",
+      "conforms_to": "https://www.w3.org/TR/sparql11-query/#propertypaths",
+      "description": "A string encoding a SPARQL Property Path. The value of the string MUST conform to SPARQL syntax and SHOULD dereference to zero or more valid objects within the current instance document when encoded as RDF.",
+      "notes": [
+        "If you are authoring schemas in LinkML YAML, the type is referenced with the lower case \"sparqlpath\"."
+      ],
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "base": "str",
+      "uri": "xsd:string",
+      "repr": "str"
+    }
+  },
+  "enums": {
+    "RecordTypeEnum": {
+      "name": "RecordTypeEnum",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "permissible_values": {
+        "FeatureCollection": {
+          "text": "FeatureCollection"
+        }
+      }
+    },
+    "FeatureTypeEnum": {
+      "name": "FeatureTypeEnum",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "permissible_values": {
+        "Feature": {
+          "text": "Feature"
+        }
+      }
+    }
+  },
+  "classes": {
+    "dh_interface": {
+      "name": "dh_interface",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture"
+    },
+    "Record": {
+      "name": "Record",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "is_a": "dh_interface",
+      "attributes": {
+        "id": {
+          "name": "id",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "identifier": true,
+          "owner": "Record",
+          "domain_of": [
+            "Record",
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        },
+        "type": {
+          "name": "type",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Record",
+          "domain_of": [
+            "Record",
+            "Feature"
+          ],
+          "range": "RecordTypeEnum",
+          "required": true
+        }
+      },
+      "unique_keys": {
+        "identity": {
+          "unique_key_name": "identity",
+          "unique_key_slots": [
+            "id"
+          ]
+        }
+      }
+    },
+    "Feature": {
+      "name": "Feature",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "attributes": {
+        "id": {
+          "name": "id",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "identifier": true,
+          "owner": "Feature",
+          "domain_of": [
+            "Record",
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        },
+        "parent": {
+          "name": "parent",
+          "annotations": {
+            "foreign_key": {
+              "tag": "foreign_key",
+              "value": "Record.id"
+            }
+          },
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Feature",
+          "domain_of": [
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        },
+        "type": {
+          "name": "type",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Feature",
+          "domain_of": [
+            "Record",
+            "Feature"
+          ],
+          "range": "FeatureTypeEnum",
+          "required": true
+        },
+        "geometry_type": {
+          "name": "geometry_type",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Feature",
+          "domain_of": [
+            "Feature"
+          ],
+          "range": "string",
+          "required": true
+        }
+      },
+      "unique_keys": {
+        "identity": {
+          "unique_key_name": "identity",
+          "unique_key_slots": [
+            "id"
+          ]
+        }
+      }
+    },
+    "Polygon": {
+      "name": "Polygon",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "attributes": {
+        "id": {
+          "name": "id",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "identifier": true,
+          "owner": "Polygon",
+          "domain_of": [
+            "Record",
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        },
+        "parent": {
+          "name": "parent",
+          "annotations": {
+            "foreign_key": {
+              "tag": "foreign_key",
+              "value": "Feature.id"
+            }
+          },
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Polygon",
+          "domain_of": [
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        }
+      },
+      "unique_keys": {
+        "identity": {
+          "unique_key_name": "identity",
+          "unique_key_slots": [
+            "id"
+          ]
+        }
+      }
+    },
+    "Ring": {
+      "name": "Ring",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "attributes": {
+        "id": {
+          "name": "id",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "identifier": true,
+          "owner": "Ring",
+          "domain_of": [
+            "Record",
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        },
+        "parent": {
+          "name": "parent",
+          "annotations": {
+            "foreign_key": {
+              "tag": "foreign_key",
+              "value": "Polygon.id"
+            }
+          },
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Ring",
+          "domain_of": [
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        }
+      },
+      "unique_keys": {
+        "identity": {
+          "unique_key_name": "identity",
+          "unique_key_slots": [
+            "id"
+          ]
+        }
+      }
+    },
+    "Point": {
+      "name": "Point",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "attributes": {
+        "id": {
+          "name": "id",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "identifier": true,
+          "owner": "Point",
+          "domain_of": [
+            "Record",
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        },
+        "parent": {
+          "name": "parent",
+          "annotations": {
+            "foreign_key": {
+              "tag": "foreign_key",
+              "value": "Ring.id"
+            }
+          },
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Point",
+          "domain_of": [
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        }
+      },
+      "unique_keys": {
+        "identity": {
+          "unique_key_name": "identity",
+          "unique_key_slots": [
+            "id"
+          ]
+        }
+      }
+    },
+    "Coordinate": {
+      "name": "Coordinate",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "attributes": {
+        "id": {
+          "name": "id",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "identifier": true,
+          "owner": "Coordinate",
+          "domain_of": [
+            "Record",
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        },
+        "parent": {
+          "name": "parent",
+          "annotations": {
+            "foreign_key": {
+              "tag": "foreign_key",
+              "value": "Point.id"
+            }
+          },
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Coordinate",
+          "domain_of": [
+            "Feature",
+            "Polygon",
+            "Ring",
+            "Point",
+            "Coordinate"
+          ],
+          "range": "string",
+          "required": true
+        },
+        "value": {
+          "name": "value",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Coordinate",
+          "domain_of": [
+            "Coordinate"
+          ],
+          "range": "double",
+          "required": true
+        }
+      },
+      "unique_keys": {
+        "identity": {
+          "unique_key_name": "identity",
+          "unique_key_slots": [
+            "id"
+          ]
+        }
+      }
+    },
+    "Container": {
+      "name": "Container",
+      "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+      "attributes": {
+        "Record": {
+          "name": "Record",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Container",
+          "domain_of": [
+            "Container"
+          ],
+          "range": "Record",
+          "multivalued": true,
+          "inlined": true,
+          "inlined_as_list": true
+        },
+        "Feature": {
+          "name": "Feature",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Container",
+          "domain_of": [
+            "Container"
+          ],
+          "range": "Feature",
+          "multivalued": true,
+          "inlined": true,
+          "inlined_as_list": true
+        },
+        "Polygon": {
+          "name": "Polygon",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Container",
+          "domain_of": [
+            "Container"
+          ],
+          "range": "Polygon",
+          "multivalued": true,
+          "inlined": true,
+          "inlined_as_list": true
+        },
+        "Ring": {
+          "name": "Ring",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Container",
+          "domain_of": [
+            "Container"
+          ],
+          "range": "Ring",
+          "multivalued": true,
+          "inlined": true,
+          "inlined_as_list": true
+        },
+        "Point": {
+          "name": "Point",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Container",
+          "domain_of": [
+            "Container"
+          ],
+          "range": "Point",
+          "multivalued": true,
+          "inlined": true,
+          "inlined_as_list": true
+        },
+        "Coordinate": {
+          "name": "Coordinate",
+          "from_schema": "https://example.org/dcexcel-evaluation/usgs-rupture",
+          "owner": "Container",
+          "domain_of": [
+            "Container"
+          ],
+          "range": "Coordinate",
+          "multivalued": true,
+          "inlined": true,
+          "inlined_as_list": true
+        }
+      },
+      "tree_root": true
+    }
+  },
+  "@type": "SchemaDefinition",
+  "slots": {}
+}

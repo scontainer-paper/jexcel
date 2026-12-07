@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JExcel</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23236c51'/%3E%3Ctext x='7' y='23' fill='white' font-family='sans-serif' font-size='22'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/vendor/tabulator.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/vendor/tabulator.min.js"></script>
+  <script type="module" src="/static/app.mjs"></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">J<span>Excel</span></a></header>
+  <nav class="steps" aria-label="Workflow"><button id="schema-step" class="active"><b>1</b> Define schema</button><span>—</span><button id="workbook-step" disabled><b>2</b> Fill workbook</button><span>—</span><button id="review-step" disabled><b>3</b> Review & export</button><span id="save-status" aria-live="polite"></span></nav>
+  <div id="notice" role="alert" hidden></div>
+  <main>
+    <section id="schema-view">
+      <div class="page-title"><div><h1>JSON Schema</h1></div><button id="example">Load example schema</button></div>
+      <div class="schema-columns">
+        <article class="card source-card"><div class="card-title"><h2>JSON Schema</h2><button id="format-schema" class="quiet">Format</button></div><label class="sr-only" for="schema-input">JSON Schema source</label><textarea id="schema-input" spellcheck="false" placeholder="Enter JSON Schema"></textarea><div id="parse-status" class="card-foot" aria-live="polite"></div></article>
+        <article class="card tree-card"><div class="card-title"><h2>Field structure</h2><span id="sheet-count" class="badge"></span></div><div id="schema-tree" class="tree"></div></article>
+      </div>
+      <details id="adjustments" class="card adjustments" hidden><summary id="adjustment-title">Schema adjustments</summary><div id="adjustment-list"></div></details>
+      <div class="schema-bottom"><div><label class="check"><input type="checkbox" id="preserve-state" checked> Preserve empty values and null</label><p class="muted">Empty, null and unfilled values remain distinct.</p><label class="check"><input type="checkbox" id="inline-scalars"> Scalar arrays in one cell (@)</label></div><div class="actions"><button id="normalized" disabled>Download schema</button><button id="schema-examples" disabled>Generate example data</button><button id="generate" class="primary" disabled>Generate Excel template</button></div></div>
+      <div id="resume-area" hidden><button id="resume">Resume saved workbook</button></div>
+    </section>
+    <section id="workbook-view" hidden>
+      <div class="workbook-heading"><div><h1 id="workbook-title">Workbook</h1></div><div class="actions"><button id="template-download">Download blank template</button><button id="workbook-download">Download filled Excel</button><button id="workbook-examples">Generate example data</button><button id="upload-button">Import Excel</button><input id="upload" type="file" accept=".xlsx" hidden><button id="retry" hidden>Retry saving</button><button id="review" class="primary">Validate & export JSON</button></div></div>
+      <div id="example-info" hidden><span>Generated example data</span><button id="previous-workbook" class="quiet" hidden>Return to previous workbook</button></div>
+      <div class="workbook-layout" id="workbook-layout">
+        <aside class="error-sidebar" id="error-sidebar" aria-label="Data errors" aria-hidden="true" inert><section class="validation card"><div class="card-title"><h2 id="validation-title">Validation</h2><div class="actions"><span id="timing" class="muted" hidden></span><button id="validate" class="quiet">Recheck data</button></div></div><div id="errors" aria-live="polite"></div></section></aside>
+      <div class="workbook-card"><div id="sheet-tabs" role="tablist"></div><div class="sheet-toolbar"><div><strong id="sheet-title"></strong><span id="sheet-help" class="muted"></span></div><div class="actions"><button id="undo" class="quiet">Undo</button><button id="redo" class="quiet">Redo</button><button id="clear-row" class="quiet" disabled>Delete entry</button><button id="add-rows" class="quiet">Add row</button></div></div><div id="grid"></div><div class="grid-footer"><span id="row-count"></span></div></div>
+      </div>
+    </section>
+  </main>
+  <div id="cell-error-bubble" role="tooltip" hidden></div>
+  <dialog id="delete-entry-dialog" aria-labelledby="delete-entry-title"><div class="card-title"><h2 id="delete-entry-title">Delete entry</h2></div><div class="review-body"><p id="delete-entry-description"></p></div><div class="dialog-footer"><button id="cancel-delete">Cancel</button><button id="confirm-delete" class="danger">Delete entry</button></div></dialog>
+  <dialog id="parent-dialog" aria-labelledby="parent-dialog-title"><div class="card-title"><div><h2 id="parent-dialog-title">Choose parent</h2><p id="parent-dialog-target"></p></div><button id="close-parent" aria-label="Close parent selection">×</button></div><div id="parent-grid"></div><div class="dialog-footer"><span id="parent-selection-status" role="status"></span><div class="actions"><button id="edit-parent-sheet">Open parent sheet</button><button id="cancel-parent">Cancel</button><button id="confirm-parent" class="primary" disabled>Use selected row</button></div></div></dialog>
+  <dialog id="example-dialog"><div class="card-title"><h2>Generate example data</h2><button id="close-examples" aria-label="Close example generation">×</button></div><div class="review-body"><label for="example-count">Number of records</label> <input id="example-count" type="number" min="1" max="20" value="3"><p id="example-error" role="alert"></p></div><div class="dialog-footer"><button id="generate-examples" class="primary">Generate in new workbook</button></div></dialog>
+  <dialog id="review-dialog"><div class="card-title"><h2>JSON preview</h2><button id="close-review" aria-label="Close review">×</button></div><div class="review-body"><label>Export as <select id="json-shape"><option value="single">Single record</option><option value="records">Records keyed by ID</option><option value="list">List of records</option></select></label><p id="review-summary"></p><pre id="json-preview"></pre></div><div class="dialog-footer"><button id="confirm-export" class="primary">Confirm & download JSON</button></div></dialog>
+</body>
+</html>
